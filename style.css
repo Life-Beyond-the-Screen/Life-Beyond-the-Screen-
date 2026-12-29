@@ -473,3 +473,7 @@ footer p {
         font-size: 17px;
     }
 }
+.hero-image,
+.hero img[alt="Campaign hero"] {
+  display: none !important;
+}
